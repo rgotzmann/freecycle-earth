@@ -3,7 +3,7 @@
 # Freecycle Earth
 
 [Freecycle Earth](https://freecycleearth.com) is an environmental consulting company offering sliding-scale services to communities, nonprofits, and local government navigating pollution, conservation, and climate challenges.
-
+![Dashboard](website_homepage.png)
 ## Services
 
 - Environmental Assessment
